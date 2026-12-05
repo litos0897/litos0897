@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👨‍💻 ¡Hola! Soy Carlos Sánchez Criado
+# 👨‍💻 ¡Hola! Soy Carlos
 
 **Estudiante de 2º de Desarrollo de Aplicaciones Multiplataforma (DAM)**
 
