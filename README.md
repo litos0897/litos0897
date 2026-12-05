@@ -50,13 +50,3 @@ Aquí iré subiendo las prácticas, ejercicios y proyectos desarrollados durante
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ---
-
-<details>
-<summary><b>📊 Ver estadísticas de actividad en GitHub</b></summary>
-<br>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=litos0897&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub de litos0897" />
-</div>
-
-</details>
